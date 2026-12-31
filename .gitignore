@@ -1,0 +1,17 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+config.local.php
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime files and temporary exports
+*.log
+*.pid
+*.zip
+.agents/SESSION.md

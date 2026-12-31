@@ -1,0 +1,31 @@
+    <!doctype html>
+    <html lang="ar" dir="rtl">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>إرسال البيانات | سِجلّ</title>
+        <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/demo.css"><script src="assets/demo.js" defer></script></head>
+    <body class="pages-demo dashboard-body">
+            <aside class="sidebar">
+            <a class="brand" href="send.html"><span class="brand-mark" aria-hidden="true">س</span><span>سِجلّ<small>دفترك الرقمي</small></span></a>
+            <span class="sidebar-label">القائمة الرئيسية</span>
+            <nav aria-label="القائمة الرئيسية">
+                <a aria-current="page" href="send.html"><span class="nav-symbol" aria-hidden="true">＋</span>إضافة سجل<span class="nav-number">01</span></a>
+                <a  href="records.html"><span class="nav-symbol" aria-hidden="true">▤</span>أرشيف البيانات<span class="nav-number">02</span></a>
+            </nav>
+            <div class="sidebar-note"><span class="status-dot" aria-hidden="true"></span>مساحتك الخاصة<p>أضف بياناتك واحتفظ بها للرجوع إليها في أي وقت.</p></div>
+            <div class="account-panel"><span class="avatar" aria-hidden="true">●</span><div><small>الحساب الحالي</small><strong>friend_demo</strong></div></div>
+            <form action="index.html" method="post" class="logout-form"><button class="logout" type="submit">تسجيل الخروج <span aria-hidden="true">↗</span></button></form>
+        </aside>
+        <div class="app-shell"><header class="topbar"><span>مساحة الطالب <span class="crumb-divider">/</span> إرسال البيانات</span><span class="topbar-tag">سِجلّ · إدارة البيانات</span></header>
+        <main class="container"><div class="demo-banner" role="note"><strong>معاينة تفاعلية</strong><span>بيانات وهمية للتجربة فقط؛ لا تُدخل معلومات شخصية. الحسابات وقاعدة MySQL تعمل في نسخة PHP.</span><a href="https://github.com/milak-web/sijill-portal-php">ملفات المشروع ↗</a></div>
+    <div class="page-heading"><div><span class="eyebrow">إضافة جديدة / 01</span><h1>إرسال البيانات</h1><p class="muted">ثلاث خانات، وسجل جديد في دفترك.</p></div><div class="summary-chip"><strong>2</strong><span>سجل في أرشيفك</span></div></div>
+<section class="entry-board"><div class="board-heading"><div><span class="sheet-label">نموذج إدخال البيانات</span><h2>اكتب التفاصيل هنا.</h2></div><span class="required-label">* جميع الحقول مطلوبة</span></div>
+<form action="#" method="post" class="entry-form">    <div class="field-row"><span class="field-number" aria-hidden="true">01</span><div class="field-copy"><label for="username">الاسم</label><small>اسم صاحب البيانات</small></div><div class="field-control"><input id="username" name="username" value="" maxlength="100" autocomplete="name" placeholder="مثال: محمد أحمد" required></div></div>
+    <div class="field-row"><span class="field-number" aria-hidden="true">02</span><div class="field-copy"><label for="tel">رقم الهاتف</label><small>مع رمز الدولة أو بدونه</small></div><div class="field-control"><input id="tel" name="tel" type="tel" dir="ltr" value="" maxlength="25" autocomplete="tel" placeholder="+218 91 123 4567" required></div></div>
+    <div class="field-row"><span class="field-number" aria-hidden="true">03</span><div class="field-copy"><label for="email">البريد الإلكتروني</label><small>عنوان البريد للتواصل</small></div><div class="field-control"><input id="email" name="email" type="email" dir="ltr" value="" maxlength="254" autocomplete="email" placeholder="hello@example.com" required></div></div>
+    <div class="entry-actions"><p><span class="status-dot" aria-hidden="true"></span>سيُحفظ السجل في حسابك بعد الإرسال.</p><button type="submit">إرسال وحفظ البيانات <span aria-hidden="true">↗</span></button></div>
+</form></section>
+<div class="after-form"><div><span class="after-icon" aria-hidden="true">▤</span><div><h2>تبحث عن سجل سابق؟</h2><p>كل ما أرسلته موجود في أرشيفك.</p></div></div><a href="records.html">فتح أرشيف البيانات ←</a></div>
+</main><footer>سِجلّ <span> / </span> مساحة صغيرة لبياناتك</footer></div></body></html>
